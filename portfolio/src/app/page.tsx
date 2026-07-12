@@ -8,7 +8,7 @@ import { ModeToggle } from "@/components/mode-toggle";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Mail, ExternalLink, Download, Code2, Database, Terminal, Cpu, Layout, Server, Sparkles, Zap, Wrench, Microscope, BookOpen } from "lucide-react";
-import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaYoutube } from "react-icons/fa";
 import Link from "next/link";
 
 const fadeInUp = {
@@ -86,6 +86,10 @@ export default function Portfolio() {
               <Link href="https://www.linkedin.com/in/dhanunjaya-suppa/" target="_blank" rel="noreferrer" className={cn(buttonVariants({ variant: "ghost", size: "icon" }), "rounded-full")}>
                 <FaLinkedin className="w-5 h-5" />
                 <span className="sr-only">LinkedIn</span>
+              </Link>
+              <Link href="https://www.youtube.com/@AI.inTelugu" target="_blank" rel="noreferrer" className={cn(buttonVariants({ variant: "ghost", size: "icon" }), "rounded-full")}>
+                <FaYoutube className="w-5 h-5 text-red-500" />
+                <span className="sr-only">YouTube</span>
               </Link>
             </div>
           </motion.div>
@@ -516,6 +520,9 @@ export default function Portfolio() {
               </li>
               <li>
                 <strong className="text-foreground">Modern Developer Tooling:</strong> Continuously refining my DX by testing out new bundlers (Turbopack, Vite), code editors (Cursor), and AI-augmented coding practices.
+              </li>
+              <li>
+                <strong className="text-foreground">Teaching AI:</strong> Sharing my knowledge, tutorials, and explorations with the community through my YouTube channel, <a href="https://www.youtube.com/@AI.inTelugu" target="_blank" rel="noreferrer" className="text-primary hover:underline font-medium">AI in Telugu</a>.
               </li>
             </ul>
           </motion.div>
