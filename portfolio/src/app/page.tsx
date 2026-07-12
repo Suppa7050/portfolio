@@ -522,7 +522,7 @@ export default function Portfolio() {
                 <strong className="text-foreground">Modern Developer Tooling:</strong> Continuously refining my DX by testing out new bundlers (Turbopack, Vite), code editors (Cursor), and AI-augmented coding practices.
               </li>
               <li>
-                <strong className="text-foreground">Teaching AI:</strong> Sharing my knowledge, tutorials, and explorations with the community through my YouTube channel, <a href="https://www.youtube.com/@AI.inTelugu" target="_blank" rel="noreferrer" className="text-primary hover:underline font-medium">AI in Telugu</a>.
+                <strong className="text-foreground">Teaching AI:</strong> Making Artificial Intelligence simple and accessible to the Telugu-speaking community through my YouTube channel, <a href="https://www.youtube.com/@AI.inTelugu" target="_blank" rel="noreferrer" className="text-primary hover:underline font-medium">AI in Telugu</a>. I cover everything from breaking down core concepts like LLMs and Attention mechanisms, to practical tutorials on AI tools and automation.
               </li>
             </ul>
           </motion.div>
