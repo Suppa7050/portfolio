@@ -1,0 +1,7 @@
+# Ignore everything in the root directory by default
+/*
+
+# EXCEPT the following files and directories required to host the website
+!/portfolio/
+!/README.md
+!.gitignore
